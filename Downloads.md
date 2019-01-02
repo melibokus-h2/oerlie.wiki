@@ -1,1 +1,1 @@
-* DVB-T2 scan table for TvHeadend
+* [de-generic-all-channels](https://github.com/melibokus-h2/oerlie/blob/master/.kodi/addons/service.tvheadend42/dvb-scan/dvb-t/de-generic-all-channels) DVB-T2 scan table for TvHeadend
