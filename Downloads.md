@@ -1,0 +1,1 @@
+* DVB-T2 scan table for TvHeadend
