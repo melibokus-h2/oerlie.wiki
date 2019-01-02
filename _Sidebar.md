@@ -7,3 +7,5 @@ HowTo
 FAQ
 
 Open Tasks
+
+Downloads
