@@ -20,7 +20,7 @@ Diese Projektseite dokumentiert meine eigene Vorgehensweise und soll es jedem er
 Aus der Vielzahl der möglichen Software Kombinationen habe ich folgende ausgewählt:
 
 LibereELEC (= Betriebssystem auf Linux Basis für Kodi)
-\+ Kodi (= Mediaplayer-Software)
+\n+ Kodi (= Mediaplayer-Software)
 ++ TvHeadend (= TV-Streaming-Software)
 
 # Auswahl der Hardware
