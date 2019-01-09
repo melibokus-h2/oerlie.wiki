@@ -1,6 +1,6 @@
 # Oerlie
 
-der linuxbasierte Fersehempfänger für die öffentlich rechtlichen Programme (öffentlich rechtlicher Linux Empfänger, kurz: oerlie) erlaubt insbesondere den gebührenfreien Empfang von zahlreichen Fersehprogrogrammen über Antenne (DVB-T2) oder das Internet (IPTV) und das Aufnehmen von Sendungen.
+der linuxbasierte Fernsehempfänger für die öffentlich rechtlichen Programme (öffentlich rechtlicher Linux Empfänger, kurz: oerlie) erlaubt insbesondere den gebührenfreien Empfang von zahlreichen Fernsehprogrogrammen über Antenne (DVB-T2) oder das Internet (IPTV) und das Aufnehmen von Sendungen.
 
 # Botschaft
 _**Die gebührenfreie Nutzung der Fernsehangebote (abgesehen von der Haushaltsabgabe/GEZ Gebühr) ist möglich!**_
@@ -14,13 +14,13 @@ _**Die gebührenfreie Nutzung der Fernsehangebote (abgesehen von der Haushaltsab
 
 Dies alles kann aus unterschiedlichen Projekten bzw. von verschiedenen Anbietern/Herstellern über das Internet bezogen werden. Allein, die Vielfalt, die unzähligen Varianten und Kombinationsmöglichkeiten machen es dem Unerfahren schwer bis unmöglich, eine geeignete Auswahl zu treffen. Darüber hinaus setzt die Einrichtung der Lösung oft vertiefte Kenntnisse voraus, was eine weitere erhebliche Hürde darstellt.
 
-Diese Projektseite dokumentiert meine eigene Vorgehenesweise und soll es auch ermöglichen, die vorhandenen Technologien ohne große Einarbeitung und weiteren Aufwand zu nutzen.
+Diese Projektseite dokumentiert meine eigene Vorgehensweise und soll es jedem ermöglichen, die vorhandenen Technologien ohne große Einarbeitung und weiteren Aufwand zu nutzen.
 
 # Auswahl der Software
 Aus der Vielzahl der möglichen Software Kombinationen habe ich folgende ausgewählt:
 
 LibereELEC (= Betriebssystem auf Linux Basis für Kodi)
-++ Kodi (= Mediaplayer-Software)
+\+ Kodi (= Mediaplayer-Software)
 ++ TvHeadend (= TV-Streaming-Software)
 
 # Auswahl der Hardware
