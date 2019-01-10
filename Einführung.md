@@ -20,17 +20,26 @@ Diese Projektseite dokumentiert meine eigene Vorgehensweise und soll es jedem er
 Nach kursorischer Prüfung verschiedener Lösungen im Jahr 2017, habe ich folgenden Softwarestack ausgewählt:
 
 LibereELEC = Betriebssystem auf Linux Basis für Kodi
+
 & Kodi = Mediaplayer-Software
+
 & TvHeadend = TV-Streaming-Software
 
 # Welche Hardware?
 Raspberry PI 3 B+ mit Gehäuse, Netzteil und SD-Speicherkarte
+
 & Astrometa/... DVB-T2 USB Dongle mit kurzem USB-Verlägerungskabel (optional)
+
 & HDMI Anschlusskabel (CEC-fähig und nicht zu lang)
+
 & Festplatte 4 TB (optional)
+
 & natürlich ein Fernsehgerät/Bildschirm mit Fernbedienung und HDMI-Anschluss
+
 & einen PC zur Konfiguration der Lösung
+
 & eine Computer-Tastatur, ggf. mit Bluetooth Verbindungsmöglichleit, für den Raspberry PI (optional, macht aber das Leben leichter)  
+
 & ein Smartphone (optional)
 
 Hier gibt es detailiertere Hintergrundinformation und die Kurzanleitung.
