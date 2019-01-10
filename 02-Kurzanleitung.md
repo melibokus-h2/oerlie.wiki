@@ -1,5 +1,9 @@
-# LibreELEC/Kodi auf SD-Karte für den Einplatinenrechner vorbereiten.
+Die grundsätzliche Vorgehnsweise ist möglichst vorhandene Standards/Lösungen wie sie sind zu nutzen und nur dort, wo es für die Zwecke von oerlie zwingend erforderlich ist, einzugreifen.
 
-# LibreELEC/Kodi auf Einplatinenrechner in Betrieb nehmen und einrichten.
+So werden für die Einrichtung von oerlie die Standardanleitungen/Vorgehensweisen genutzt. Wo das nicht ausreicht, gibt es Anleitungen zum "Klicken" auf der graphischen Benutzeroberfläche von Kodi sowie Befehlslisten/Skripte zur Eingabe auf der Kommadooberfläche des Einplatinenrechners. Letztere sind in einfachen Textdateien zusammengefasst und in der komprimierten Datei oerlie.zip unter Download enthalten.
 
-# TVHeadend TV-Streamimg-Software einrichten
+### LibreELEC/Kodi auf SD-Karte für den Einplatinenrechner vorbereiten.
+
+### LibreELEC/Kodi auf Einplatinenrechner in Betrieb nehmen und einrichten.
+
+### TVHeadend TV-Streamimg-Software einrichten
