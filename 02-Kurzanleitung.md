@@ -5,5 +5,18 @@ So werden für die Einrichtung von oerlie die Standardanleitungen/Vorgehensweise
 ### LibreELEC/Kodi auf SD-Karte für den Einplatinenrechner vorbereiten.
 
 ### LibreELEC/Kodi auf Einplatinenrechner in Betrieb nehmen und einrichten.
+   >  >Welcome
+>     Next
+>     >Hostname: oerlie
+>     Next
+>     >The following Networks are currently available
+>     Next (if only one as expected, otherwise select appropriate, also good opportunity to notice the IP adress mentioned, somewhat like 192.168.172.22)
+>     >Configure Services
+>     Enable SSH and Samba (default only samba is enabled)
+>     Next
+>     >Thank you
+>     Next
+
+
 
 ### TVHeadend TV-Streamimg-Software einrichten
